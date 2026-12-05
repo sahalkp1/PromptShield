@@ -4,7 +4,7 @@
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Phase](https://img.shields.io/badge/phase-1%20(setup%20%26%20planning)-blue)
-![Python](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)
 ![Node](https://img.shields.io/badge/node-LTS-339933?logo=nodedotjs&logoColor=white)
 ![License](https://img.shields.io/badge/license-TBD-lightgrey)
 
@@ -118,7 +118,7 @@ PromptShield/
 
 - Windows 11 (other platforms are untested)
 - [Git](https://git-scm.com/downloads/win)
-- [Python 3.11](https://www.python.org/downloads/release/python-3119/)
+- [Python 3.12](https://www.python.org/downloads/release/python-3119/)
 - [Node.js LTS](https://nodejs.org/en/download)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) (optional during early development)
 - [Ollama](https://ollama.com/download/windows) (for the demo agent)
