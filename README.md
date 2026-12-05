@@ -191,17 +191,6 @@ Then open a Pull Request into `main` on GitHub.
 - 📦 Never commit virtual environments, `node_modules`, or large model files.
 - 🔄 Pull the latest `main` before starting work.
 
----
-
-## 👥 Team
-
-| Role | Name | Responsibility |
-| --- | --- | --- |
-| Team Lead | _TBD_ | Repository, coordination |
-| M1 | _TBD_ | ML classifier |
-| M2 | _TBD_ | Backend and decision engine |
-| M3 | _TBD_ | Agent and Ollama integration |
-| M4 | _TBD_ | Frontend dashboard |
 
 ---
 
