@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments - NEVER upload these
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables - NEVER upload secrets
+.env
+.env.*
+!.env.example
+
+# Node.js (for future frontend)
+node_modules/
+dist/
+.next/
+
+# Model files and datasets - too large for GitHub
+*.bin
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.safetensors
+models/
+data/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
